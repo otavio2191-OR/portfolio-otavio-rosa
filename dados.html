@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Somando dois dados | Portfólio pessoal de Otávio Augusto Rosa, estudante de Análise e Desenvolvimento de Sistemas.">
+  <title>Somando dois dados · Otávio Rosa</title>
+  <link rel="stylesheet" href="../estilo.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Pular para o conteúdo</a>
+  <!-- O mesmo menu aparece em todas as páginas, inclusive nos estudos. -->
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Otávio Rosa, página inicial"><span class="brand-sign" aria-hidden="true">or.</span><span>Otávio Rosa</span></a>
+    <nav aria-label="Navegação principal"><a href="../index.html">Sobre mim</a> <a href="../formacao.html">Formação</a> <a href="../portfolio.html">Portfólio</a> <a href="../contato.html">Contato</a></nav>
+  </div></header>
+  <main id="principal" class="wrap">
+    <div class="page-heading"><a class="back" href="../portfolio.html">← Portfólio</a><h1>Somando <em>dois dados.</em></h1>
+    <p class="lead">Por que é mais fácil tirar 7 do que 12?</p></div>
+    <div class="lab-grid"><section class="form-card"><label for="soma">Escolha a soma</label>
+    <select id="soma"><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7" selected>7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option></select>
+    <p>Para dois dados comuns, justos e independentes, cada par ordenado tem a mesma chance. A linha indica o primeiro dado e a coluna, o segundo.</p>
+    <p class="dice-result" id="chance" role="status" aria-live="polite"></p></section>
+    <figure class="plate mini"><figcaption><span class="plate-tag">Pares possíveis</span><strong>Soma <span id="alvo">7</span></strong></figcaption>
+    <table class="matrix"><caption class="sr-only">Somas de dois dados. As linhas indicam o primeiro dado e as colunas, o segundo.</caption><thead><tr><td>+</td><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th></tr></thead><tbody><tr><th scope="row">1</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td class="hit">7</td></tr><tr><th scope="row">2</th><td>3</td><td>4</td><td>5</td><td>6</td><td class="hit">7</td><td>8</td></tr><tr><th scope="row">3</th><td>4</td><td>5</td><td>6</td><td class="hit">7</td><td>8</td><td>9</td></tr><tr><th scope="row">4</th><td>5</td><td>6</td><td class="hit">7</td><td>8</td><td>9</td><td>10</td></tr><tr><th scope="row">5</th><td>6</td><td class="hit">7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><th scope="row">6</th><td class="hit">7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr></tbody></table></figure></div>
+  </main>
+  <footer class="wrap foot"><span>Otávio Augusto Rosa</span><span>Barueri, SP</span></footer>
+</body>
+</html>
